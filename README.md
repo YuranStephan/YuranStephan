@@ -2,8 +2,6 @@
 
 Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artificial Intelligence and Machine Learning. I'm just an introvert with a computer plugged into the internet, so whenever I can I contribute to open source projects (I believe code should belong to humanity).
 
-[![Yuran Stephan Magodine: open source contributor, Big Data, AI and Machine Learning](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2EA44F&width=520&lines=Open+source+contributor;Fixing+Windows+support+in+dev+tools;Big+Data+%C2%B7+AI+%C2%B7+Machine+Learning)](https://github.com/YuranStephan)
-
 ### 🚀 Open source contributions
 
 <!-- OSS:START -->
@@ -52,7 +50,7 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 Last 12 months: ![contributions: 114](https://img.shields.io/badge/contributions-114-216e39?style=flat-square) ![commits: 47](https://img.shields.io/badge/commits-47-2ea44f?style=flat-square) ![pull requests: 14](https://img.shields.io/badge/pull%20requests-14-0969da?style=flat-square) ![issues: 1](https://img.shields.io/badge/issues-1-bf8700?style=flat-square) ![private contributions: 45](https://img.shields.io/badge/private%20contributions-45-57606a?style=flat-square)
 <!-- ACTIVITY:END -->
 
-### 🧩 My projects
+### 🧩 Some small/mid side projects
 
 <!-- REPOS:START -->
 | Project | What it is | Language |
@@ -67,4 +65,4 @@ Last 12 months: ![contributions: 114](https://img.shields.io/badge/contributions
   <img height="165" src="https://streak-stats.demolab.com?user=YuranStephan&hide_border=true&theme=transparent" alt="GitHub contribution streak for Yuran Stephan Magodine" />
 </p>
 
-<sub>Open to collaborate on projects that use machine learning and automation for real problems. Fun fact: I enjoy strategic games like chess ♟️</sub>
+<sub>Open to collaborate on projects that use machine learning and automation for real problems. </sub>
