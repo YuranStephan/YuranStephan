@@ -1,7 +1,6 @@
 ### Hi, I'm Yuran Stephan Magodine 👋
 
-Computer and Telecommunications Engineer from Mozambique 🇲🇿 (my name is sometimes written Yuran Stefan Magodine). I work on data analysis, business intelligence and AI / IoT solutions, and I contribute to open source developer tools, mostly fixing Windows support in projects written in Rust and TypeScript.
-
+Computer Engineer I work direct  with Big data , Artificiall Inteligence and Machine Learning, and Im just an introvert with a computer plugged to the internet so whenever i can contribute to open source projects (i believe code should belong to humanity).
 ### Open source contributions
 
 <!-- OSS:START -->
