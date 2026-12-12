@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -23,6 +24,13 @@ BIG_REPO_STARS = 10_000
 MAX_REPOS = 6
 # Own repos that should never be listed, even with a description.
 HIDE_REPOS = {USER.lower()}
+# Shorter name / English description for repos whose own ones don't fit the table.
+REPO_OVERRIDES = {
+    "Web-Application-for-Restaurant-Management-with-Intelligent-Recommendation": (
+        "restaurant-management",
+        "Web app for restaurant orders and stock, with machine learning dish recommendations",
+    ),
+}
 
 SEARCH_QUERY = """
 query($q: String!, $after: String) {
@@ -106,7 +114,7 @@ def md(text):
 
 
 def badge(label, value, color):
-    url_label = label.replace(" ", "%20").replace("-", "--")
+    url_label = urllib.parse.quote(label.replace("-", "--"), safe="")
     return f"![{label}: {value}](https://img.shields.io/badge/{url_label}-{value}-{color}?style=flat-square)"
 
 
@@ -132,12 +140,13 @@ def render_repos(nodes):
     repos.sort(key=lambda r: r["stargazerCount"], reverse=True)
     lines = ["| Project | What it is | Language |", "|---|---|---|"]
     for r in repos[:MAX_REPOS]:
-        name = f"[{md(r['name'])}]({r['url']})"
+        shown, desc = REPO_OVERRIDES.get(r["name"], (r["name"], r["description"]))
+        name = f"[{md(shown)}]({r['url']})"
         if r["stargazerCount"]:
             name += f" ⭐ {short(r['stargazerCount'])}"
-        desc = md(r["description"].strip())
-        if len(desc) > 110:
-            desc = desc[:107].rsplit(" ", 1)[0] + "…"
+        desc = md(desc.strip())
+        if len(desc) > 95:
+            desc = desc[:92].rsplit(" ", 1)[0] + "…"
         lang = (r["primaryLanguage"] or {}).get("name", "")
         lines.append(f"| {name} | {desc} | {lang} |")
     return "\n".join(lines)
@@ -183,7 +192,7 @@ def render_oss(merged, in_review):
             lines.append(f"- [{md(p['title'])}]({p['url']}) in [{r['nameWithOwner']}]({r['url']})")
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    lines += ["", f"<sub>Updated automatically every day · last run {today}</sub>"]
+    lines += ["", f"<sub>Last updated {today}</sub>"]
     return "\n".join(lines)
 
 
@@ -207,7 +216,7 @@ def main():
     new = replace_block(new, "OSS", render_oss(merged, in_review))
 
     # Only the date changed: leave the file alone so there is no daily commit.
-    strip = lambda s: re.sub(r"last run \d{4}-\d{2}-\d{2}", "", s)
+    strip = lambda s: re.sub(r"Last updated \d{4}-\d{2}-\d{2}", "", s)
     if strip(new) == strip(text):
         print("no change")
         return
