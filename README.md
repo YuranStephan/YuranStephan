@@ -2,11 +2,6 @@
 
 Computer and Telecommunications Engineer from Mozambique 🇲🇿 (my name is sometimes written Yuran Stefan Magodine). I work on data analysis, business intelligence and AI / IoT solutions, and I contribute to open source developer tools, mostly fixing Windows support in projects written in Rust and TypeScript.
 
-[![committers.top rank: public commits in Mozambique](https://user-badge.committers.top/mozambique/YuranStephan.svg)](https://committers.top/mozambique)
-[![committers.top rank: public contributions in Mozambique](https://user-badge.committers.top/mozambique_public/YuranStephan.svg)](https://committers.top/mozambique_public)
-
-**Skills:** Python · SQL · JavaScript · TypeScript · Rust · data analysis · business intelligence · machine learning · automation · IoT · networking · browser extensions
-
 ### Open source contributions
 
 <!-- OSS:START -->
