@@ -1,26 +1,11 @@
-### Hi, I'm Yuran 👋
+### Hi, I'm Yuran Stephan Magodine 👋
 
-Computer and Telecommunications Engineer from Mozambique 🇲🇿, working on data analysis, business intelligence and AI / IoT driven solutions.
+Computer and Telecommunications Engineer from Mozambique 🇲🇿 (my name is sometimes written Yuran Stefan Magodine). I work on data analysis, business intelligence and AI / IoT solutions, and I contribute to open source developer tools, mostly fixing Windows support in projects written in Rust and TypeScript.
 
-- 👀 Interested in Artificial Intelligence, Web Development and Data Science
-- 🌱 Learning advanced data analytics and cloud computing
-- 🛠️ Contributing to open source, mostly Windows fixes in developer tools
-- 💞️ Open to collaborate on projects that use machine learning and automation for real problems
-- ⚡ Fun fact: I enjoy strategic games like chess
+[![committers.top rank: public commits in Mozambique](https://user-badge.committers.top/mozambique/YuranStephan.svg)](https://committers.top/mozambique)
+[![committers.top rank: public contributions in Mozambique](https://user-badge.committers.top/mozambique_public/YuranStephan.svg)](https://committers.top/mozambique_public)
 
-<!-- ACTIVITY:START -->
-Last 12 months: ![contributions: 110](https://img.shields.io/badge/contributions-110-216e39?style=flat-square) ![commits: 43](https://img.shields.io/badge/commits-43-2ea44f?style=flat-square) ![pull requests: 14](https://img.shields.io/badge/pull%20requests-14-0969da?style=flat-square) ![issues: 1](https://img.shields.io/badge/issues-1-bf8700?style=flat-square) ![private contributions: 45](https://img.shields.io/badge/private%20contributions-45-57606a?style=flat-square)
-<!-- ACTIVITY:END -->
-
-### My projects
-
-<!-- REPOS:START -->
-| Project | What it is | Language |
-|---|---|---|
-| [youtube-pop-out-player](https://github.com/YuranStephan/youtube-pop-out-player) | Pop-Out Player for YouTube: Chrome extension that pops YouTube into a floating always-on-top player… | JavaScript |
-| [linkedin-invite-all-connections](https://github.com/YuranStephan/linkedin-invite-all-connections) | Chrome, Edge and Firefox extension that selects all your connections in the LinkedIn Page "Invite… | JavaScript |
-| [Web-Application-for-Restaurant-Management-with-Intelligent-Recommendation](https://github.com/YuranStephan/Web-Application-for-Restaurant-Management-with-Intelligent-Recommendation) | Desenvolvi uma aplicação web inovadora para otimizar a gestão de restaurantes. O sistema integra… | HTML |
-<!-- REPOS:END -->
+**Skills:** Python · SQL · JavaScript · TypeScript · Rust · data analysis · business intelligence · machine learning · automation · IoT · networking · browser extensions
 
 ### Open source contributions
 
@@ -64,9 +49,25 @@ Last 12 months: ![contributions: 110](https://img.shields.io/badge/contributions
 <sub>Updated automatically every day · last run 2026-12-12</sub>
 <!-- OSS:END -->
 
-### Stats
+### Activity
+
+<!-- ACTIVITY:START -->
+Last 12 months: ![contributions: 111](https://img.shields.io/badge/contributions-111-216e39?style=flat-square) ![commits: 44](https://img.shields.io/badge/commits-44-2ea44f?style=flat-square) ![pull requests: 14](https://img.shields.io/badge/pull%20requests-14-0969da?style=flat-square) ![issues: 1](https://img.shields.io/badge/issues-1-bf8700?style=flat-square) ![private contributions: 45](https://img.shields.io/badge/private%20contributions-45-57606a?style=flat-square)
+<!-- ACTIVITY:END -->
+
+### My projects
+
+<!-- REPOS:START -->
+| Project | What it is | Language |
+|---|---|---|
+| [youtube-pop-out-player](https://github.com/YuranStephan/youtube-pop-out-player) | Pop-Out Player for YouTube: Chrome extension that pops YouTube into a floating always-on-top player… | JavaScript |
+| [linkedin-invite-all-connections](https://github.com/YuranStephan/linkedin-invite-all-connections) | Chrome, Edge and Firefox extension that selects all your connections in the LinkedIn Page "Invite… | JavaScript |
+| [Web-Application-for-Restaurant-Management-with-Intelligent-Recommendation](https://github.com/YuranStephan/Web-Application-for-Restaurant-Management-with-Intelligent-Recommendation) | Desenvolvi uma aplicação web inovadora para otimizar a gestão de restaurantes. O sistema integra… | HTML |
+<!-- REPOS:END -->
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YuranStephan&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=default" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=YuranStephan&hide_border=true" alt="GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YuranStephan&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=default" alt="GitHub stats for Yuran Stephan Magodine" />
+  <img height="165" src="https://streak-stats.demolab.com?user=YuranStephan&hide_border=true" alt="GitHub contribution streak for Yuran Stephan Magodine" />
 </p>
+
+<sub>Open to collaborate on projects that use machine learning and automation for real problems. Fun fact: I enjoy strategic games like chess ♟️</sub>
