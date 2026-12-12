@@ -2,7 +2,7 @@
 
 Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artificial Intelligence and Machine Learning. I'm just an introvert with a computer plugged into the internet, so whenever I can I contribute to open source projects (I believe code should belong to humanity).
 
-[![Yuran Stephan Magodine: open source contributor, fixing Windows support in dev tools, Big Data, AI and Machine Learning](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2EA44F&width=520&lines=Open+source+contributor;Fixing+Windows+support+in+dev+tools;Big+Data+%C2%B7+AI+%C2%B7+Machine+Learning)](https://github.com/YuranStephan)
+[![Yuran Stephan Magodine: open source contributor, Big Data, AI and Machine Learning](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2EA44F&width=520&lines=Open+source+contributor;Fixing+Windows+support+in+dev+tools;Big+Data+%C2%B7+AI+%C2%B7+Machine+Learning)](https://github.com/YuranStephan)
 
 ### 🚀 Open source contributions
 
