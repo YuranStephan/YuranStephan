@@ -1,6 +1,6 @@
 ### Hi, I'm Yuran Stephan Magodine 👋
 
-Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artificial Intelligence and Machine Learning. I'm just an introvert with a computer plugged into the internet, so whenever I can I contribute to open source projects (I believe code should belong to humanity).
+Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artificial Intelligence and Machine Learning. I'm just an introvert with a computer plugged into the internet, so whenever I can I contribute to open source projects.
 
 ### 🚀 Open source contributions
 
