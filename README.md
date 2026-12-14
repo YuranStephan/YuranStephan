@@ -5,12 +5,20 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 ### 🚀 Open source contributions
 
 <!-- OSS:START -->
-![merged PRs: 12](https://img.shields.io/badge/merged%20PRs-12-2ea44f?style=flat-square) ![projects: 2](https://img.shields.io/badge/projects-2-0969da?style=flat-square) ![in 10k+ star repos: 1](https://img.shields.io/badge/in%2010k%2B%20star%20repos-1-8250df?style=flat-square) ![in review: 2](https://img.shields.io/badge/in%20review-2-bf8700?style=flat-square)
+![merged PRs: 13](https://img.shields.io/badge/merged%20PRs-13-2ea44f?style=flat-square) ![projects: 3](https://img.shields.io/badge/projects-3-0969da?style=flat-square) ![in 10k+ star repos: 2](https://img.shields.io/badge/in%2010k%2B%20star%20repos-2-8250df?style=flat-square) ![in review: 3](https://img.shields.io/badge/in%20review-3-bf8700?style=flat-square)
 
 | Project | Stars | Merged |
 |---|---:|---:|
-| [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 61.8k | 1 |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 1.1k | 11 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 161.2k | 1 |
+| [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 61.9k | 1 |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 1.5k | 11 |
+
+<details>
+<summary><b>farion1231/cc-switch</b> · 1 merged</summary>
+
+- [fix(windows): escape apostrophes in the PowerShell launch path](https://github.com/farion1231/cc-switch/pull/10520) · 2026-12-14 · 🚀 shipped in [CC Switch v4.0.55](https://github.com/farion1231/cc-switch/releases/tag/v4.0.55) 🙏
+
+</details>
 
 <details>
 <summary><b>sharkdp/bat</b> · 1 merged</summary>
@@ -38,16 +46,17 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 **In review now**
 
+- [PowerShell LS: quote paths with apostrophes in the PowerShell commands](https://github.com/oraios/serena/pull/2356) in [oraios/serena](https://github.com/oraios/serena)
 - [Keep apostrophes in pager paths on Windows](https://github.com/sharkdp/bat/pull/4236) in [sharkdp/bat](https://github.com/sharkdp/bat)
 - [Silence the LiteralPath dead_code warning on Windows builds](https://github.com/sharkdp/bat/pull/4235) in [sharkdp/bat](https://github.com/sharkdp/bat)
 
-<sub>Last updated 2026-12-12</sub>
+<sub>Last updated 2026-12-14</sub>
 <!-- OSS:END -->
 
 ### 📈 Activity
 
 <!-- ACTIVITY:START -->
-Last 12 months: ![contributions: 114](https://img.shields.io/badge/contributions-114-216e39?style=flat-square) ![commits: 47](https://img.shields.io/badge/commits-47-2ea44f?style=flat-square) ![pull requests: 14](https://img.shields.io/badge/pull%20requests-14-0969da?style=flat-square) ![issues: 1](https://img.shields.io/badge/issues-1-bf8700?style=flat-square) ![private contributions: 45](https://img.shields.io/badge/private%20contributions-45-57606a?style=flat-square)
+Last 12 months: ![contributions: 124](https://img.shields.io/badge/contributions-124-216e39?style=flat-square) ![commits: 52](https://img.shields.io/badge/commits-52-2ea44f?style=flat-square) ![pull requests: 16](https://img.shields.io/badge/pull%20requests-16-0969da?style=flat-square) ![issues: 2](https://img.shields.io/badge/issues-2-bf8700?style=flat-square) ![private contributions: 45](https://img.shields.io/badge/private%20contributions-45-57606a?style=flat-square)
 <!-- ACTIVITY:END -->
 
 ### 🧩 Some small/mid side projects

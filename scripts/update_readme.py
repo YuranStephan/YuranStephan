@@ -4,7 +4,8 @@
   as one number, the way GitHub's own graph shows it.
 - REPOS: my own public repositories (no forks, only ones with a description).
 - OSS: pull requests in other people's repositories, merged ones grouped by
-  project (biggest first) and the ones still in review.
+  project (biggest first) and the ones still in review. A merged PR that a
+  release's notes mention gets a small "shipped in" mark with that release.
 
 Needs GITHUB_TOKEN (the Actions token is enough).
 """
@@ -41,6 +42,16 @@ query($q: String!, $after: String) {
         title number url createdAt mergedAt
         repository { nameWithOwner url stargazerCount isPrivate owner { login } }
       }
+    }
+  }
+}
+"""
+
+RELEASES_QUERY = """
+query($owner: String!, $name: String!) {
+  repository(owner: $owner, name: $name) {
+    releases(first: 30, orderBy: {field: CREATED_AT, direction: DESC}) {
+      nodes { name tagName url description isDraft }
     }
   }
 }
@@ -152,7 +163,27 @@ def render_repos(nodes):
     return "\n".join(lines)
 
 
-def render_oss(merged, in_review):
+def shipped_in(merged):
+    """PR url -> (release, thanked) for merged PRs a release's notes mention, oldest release first."""
+    found = {}
+    for repo in {p["repository"]["nameWithOwner"] for p in merged}:
+        owner, name = repo.split("/")
+        data = graphql(RELEASES_QUERY, {"owner": owner, "name": name})["repository"]
+        releases = [r for r in data["releases"]["nodes"] if not r["isDraft"]]
+        for rel in reversed(releases):
+            notes = rel["description"] or ""
+            thanked = re.search(rf"@{re.escape(USER)}\b", notes, re.I) is not None
+            for p in merged:
+                n = p["number"]
+                if p["repository"]["nameWithOwner"] != repo or p["url"] in found:
+                    continue
+                if re.search(rf"(?<![\w/])#{n}\b|/pull/{n}\b", notes):
+                    found[p["url"]] = (rel, thanked)
+    return found
+
+
+def render_oss(merged, in_review, shipped=None):
+    shipped = shipped or {}
     by_repo = defaultdict(list)
     for p in merged:
         by_repo[p["repository"]["nameWithOwner"]].append(p)
@@ -182,7 +213,14 @@ def render_oss(merged, in_review):
         ps = sorted(ps, key=lambda p: p["mergedAt"], reverse=True)
         lines += ["", "<details>", f"<summary><b>{r['nameWithOwner']}</b> · {len(ps)} merged</summary>", ""]
         for p in ps:
-            lines.append(f"- [{md(p['title'])}]({p['url']}) · {p['mergedAt'][:10]}")
+            line = f"- [{md(p['title'])}]({p['url']}) · {p['mergedAt'][:10]}"
+            if p["url"] in shipped:
+                rel, thanked = shipped[p["url"]]
+                tag = md(rel["name"] or rel["tagName"])
+                line += f" · 🚀 shipped in [{tag}]({rel['url']})"
+                if thanked:
+                    line += " 🙏"
+            lines.append(line)
         lines += ["", "</details>"]
 
     if in_review:
@@ -213,7 +251,7 @@ def main():
         text = f.read()
     new = replace_block(text, "ACTIVITY", render_activity(profile["contributionsCollection"]))
     new = replace_block(new, "REPOS", render_repos(profile["repositories"]["nodes"]))
-    new = replace_block(new, "OSS", render_oss(merged, in_review))
+    new = replace_block(new, "OSS", render_oss(merged, in_review, shipped_in(merged)))
 
     # Only the date changed: leave the file alone so there is no daily commit.
     strip = lambda s: re.sub(r"Last updated \d{4}-\d{2}-\d{2}", "", s)
