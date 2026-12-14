@@ -56,7 +56,7 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 ### 📈 Activity
 
 <!-- ACTIVITY:START -->
-Last 12 months: ![contributions: 124](https://img.shields.io/badge/contributions-124-216e39?style=flat-square) ![commits: 52](https://img.shields.io/badge/commits-52-2ea44f?style=flat-square) ![pull requests: 16](https://img.shields.io/badge/pull%20requests-16-0969da?style=flat-square) ![issues: 2](https://img.shields.io/badge/issues-2-bf8700?style=flat-square) ![private contributions: 45](https://img.shields.io/badge/private%20contributions-45-57606a?style=flat-square)
+Last 12 months: ![contributions: 126](https://img.shields.io/badge/contributions-126-216e39?style=flat-square) ![commits: 54](https://img.shields.io/badge/commits-54-2ea44f?style=flat-square) ![pull requests: 16](https://img.shields.io/badge/pull%20requests-16-0969da?style=flat-square) ![issues: 2](https://img.shields.io/badge/issues-2-bf8700?style=flat-square) ![private contributions: 45](https://img.shields.io/badge/private%20contributions-45-57606a?style=flat-square)
 <!-- ACTIVITY:END -->
 
 ### 🧩 Some small/mid side projects
