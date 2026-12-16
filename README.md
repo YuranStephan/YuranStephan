@@ -9,9 +9,9 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 | Project | Stars | Merged |
 |---|---:|---:|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 161.6k | 1 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 161.8k | 1 |
 | [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 61.8k | 1 |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 1.8k | 11 |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2k | 11 |
 
 <details>
 <summary><b>farion1231/cc-switch</b> · 1 merged</summary>
@@ -56,7 +56,7 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 ### 📈 Activity
 
 <!-- ACTIVITY:START -->
-Last 12 months: ![contributions: 126](https://img.shields.io/badge/contributions-126-216e39?style=flat-square) ![commits: 53](https://img.shields.io/badge/commits-53-2ea44f?style=flat-square) ![pull requests: 16](https://img.shields.io/badge/pull%20requests-16-0969da?style=flat-square) ![issues: 2](https://img.shields.io/badge/issues-2-bf8700?style=flat-square) ![private contributions: 46](https://img.shields.io/badge/private%20contributions-46-57606a?style=flat-square)
+Last 12 months: ![contributions: 130](https://img.shields.io/badge/contributions-130-216e39?style=flat-square) ![commits: 53](https://img.shields.io/badge/commits-53-2ea44f?style=flat-square) ![pull requests: 16](https://img.shields.io/badge/pull%20requests-16-0969da?style=flat-square) ![issues: 2](https://img.shields.io/badge/issues-2-bf8700?style=flat-square) ![private contributions: 50](https://img.shields.io/badge/private%20contributions-50-57606a?style=flat-square)
 <!-- ACTIVITY:END -->
 
 ### 🧩 Some small/mid side projects
