@@ -9,9 +9,9 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 | Project | Stars | Merged |
 |---|---:|---:|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 161.2k | 1 |
-| [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 61.9k | 1 |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 1.5k | 11 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 161.6k | 1 |
+| [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 61.8k | 1 |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 1.8k | 11 |
 
 <details>
 <summary><b>farion1231/cc-switch</b> · 1 merged</summary>
@@ -50,13 +50,13 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 - [Keep apostrophes in pager paths on Windows](https://github.com/sharkdp/bat/pull/4236) in [sharkdp/bat](https://github.com/sharkdp/bat)
 - [Silence the LiteralPath dead_code warning on Windows builds](https://github.com/sharkdp/bat/pull/4235) in [sharkdp/bat](https://github.com/sharkdp/bat)
 
-<sub>Last updated 2026-12-14</sub>
+<sub>Last updated 2026-12-16</sub>
 <!-- OSS:END -->
 
 ### 📈 Activity
 
 <!-- ACTIVITY:START -->
-Last 12 months: ![contributions: 126](https://img.shields.io/badge/contributions-126-216e39?style=flat-square) ![commits: 54](https://img.shields.io/badge/commits-54-2ea44f?style=flat-square) ![pull requests: 16](https://img.shields.io/badge/pull%20requests-16-0969da?style=flat-square) ![issues: 2](https://img.shields.io/badge/issues-2-bf8700?style=flat-square) ![private contributions: 45](https://img.shields.io/badge/private%20contributions-45-57606a?style=flat-square)
+Last 12 months: ![contributions: 126](https://img.shields.io/badge/contributions-126-216e39?style=flat-square) ![commits: 53](https://img.shields.io/badge/commits-53-2ea44f?style=flat-square) ![pull requests: 16](https://img.shields.io/badge/pull%20requests-16-0969da?style=flat-square) ![issues: 2](https://img.shields.io/badge/issues-2-bf8700?style=flat-square) ![private contributions: 46](https://img.shields.io/badge/private%20contributions-46-57606a?style=flat-square)
 <!-- ACTIVITY:END -->
 
 ### 🧩 Some small/mid side projects
