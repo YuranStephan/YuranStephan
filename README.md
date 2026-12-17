@@ -9,9 +9,9 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 | Project | Stars | Merged |
 |---|---:|---:|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 161.8k | 1 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 162.1k | 1 |
 | [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 61.8k | 1 |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2k | 11 |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2.1k | 11 |
 
 <details>
 <summary><b>farion1231/cc-switch</b> · 1 merged</summary>
@@ -50,7 +50,7 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 - [Keep apostrophes in pager paths on Windows](https://github.com/sharkdp/bat/pull/4236) in [sharkdp/bat](https://github.com/sharkdp/bat)
 - [Silence the LiteralPath dead_code warning on Windows builds](https://github.com/sharkdp/bat/pull/4235) in [sharkdp/bat](https://github.com/sharkdp/bat)
 
-<sub>Last updated 2026-12-16</sub>
+<sub>Last updated 2026-12-17</sub>
 <!-- OSS:END -->
 
 ### 📈 Activity
