@@ -2,7 +2,7 @@
 
 Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artificial Intelligence and Machine Learning. I'm just an introvert with a computer plugged into the internet, so whenever I can I contribute to open source projects.
 
-### 🚀 Open source contributions
+### 🚀Latest Open source contributions
 
 <!-- OSS:START -->
 ![merged PRs: 16](https://img.shields.io/badge/merged%20PRs-16-2ea44f?style=flat-square) ![projects: 4](https://img.shields.io/badge/projects-4-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![in review: 3](https://img.shields.io/badge/in%20review-3-bf8700?style=flat-square)
