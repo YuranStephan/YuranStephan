@@ -9,10 +9,10 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 | Project | Stars | Merged |
 |---|---:|---:|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 163.2k | 1 |
-| [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 61.9k | 3 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 163.5k | 1 |
+| [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 62k | 3 |
 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | ⭐ 18.3k | 1 |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2.5k | 11 |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2.6k | 11 |
 
 <details>
 <summary><b>farion1231/cc-switch</b> · 1 merged</summary>
@@ -60,13 +60,13 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 - [reflect: panic in Value.Set when x comes from an unexported field](https://github.com/tinygo-org/tinygo/pull/7334) in [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
 - [PowerShell LS: quote paths with apostrophes in the PowerShell commands](https://github.com/oraios/serena/pull/2356) in [oraios/serena](https://github.com/oraios/serena)
 
-<sub>Last updated 2026-12-22</sub>
+<sub>Last updated 2026-12-23</sub>
 <!-- OSS:END -->
 
 ### 📈 Activity
 
 <!-- ACTIVITY:START -->
-Last 12 months: ![contributions: 149](https://img.shields.io/badge/contributions-149-216e39?style=flat-square) ![commits: 57](https://img.shields.io/badge/commits-57-2ea44f?style=flat-square) ![pull requests: 19](https://img.shields.io/badge/pull%20requests-19-0969da?style=flat-square) ![issues: 2](https://img.shields.io/badge/issues-2-bf8700?style=flat-square) ![private contributions: 60](https://img.shields.io/badge/private%20contributions-60-57606a?style=flat-square)
+Last 12 months: ![contributions: 150](https://img.shields.io/badge/contributions-150-216e39?style=flat-square) ![commits: 58](https://img.shields.io/badge/commits-58-2ea44f?style=flat-square) ![pull requests: 19](https://img.shields.io/badge/pull%20requests-19-0969da?style=flat-square) ![issues: 2](https://img.shields.io/badge/issues-2-bf8700?style=flat-square) ![private contributions: 60](https://img.shields.io/badge/private%20contributions-60-57606a?style=flat-square)
 <!-- ACTIVITY:END -->
 
 ### 🧩 Some small/mid side projects
