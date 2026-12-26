@@ -6,6 +6,9 @@
 - OSS: pull requests in other people's repositories, merged ones grouped by
   project (biggest first) and the ones still in review. A merged PR that a
   release's notes mention gets a small "shipped in" mark with that release.
+  Issues I opened in other people's repositories that were closed as completed
+  are listed with the change that resolved them (and its release, if any);
+  ones still open count as in review.
 
 Needs GITHUB_TOKEN (the Actions token is enough).
 """
@@ -41,6 +44,31 @@ query($q: String!, $after: String) {
       ... on PullRequest {
         title number url createdAt mergedAt
         repository { nameWithOwner url stargazerCount isPrivate owner { login } }
+      }
+    }
+  }
+}
+"""
+
+ISSUE_SEARCH_QUERY = """
+query($q: String!, $after: String) {
+  search(query: $q, type: ISSUE, first: 100, after: $after) {
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      ... on Issue {
+        title number url createdAt closedAt stateReason
+        repository { nameWithOwner url stargazerCount isPrivate owner { login } }
+        timelineItems(itemTypes: [CLOSED_EVENT], last: 1) {
+          nodes {
+            ... on ClosedEvent {
+              closer {
+                __typename
+                ... on PullRequest { number url mergedAt author { login } }
+                ... on Commit { abbreviatedOid url }
+              }
+            }
+          }
+        }
       }
     }
   }
@@ -96,10 +124,10 @@ def graphql(query, variables):
     return data["data"]
 
 
-def search(q):
+def search(q, query=SEARCH_QUERY):
     out, after = [], None
     while True:
-        page = graphql(SEARCH_QUERY, {"q": q, "after": after})["search"]
+        page = graphql(query, {"q": q, "after": after})["search"]
         out += [n for n in page["nodes"] if n]
         if not page["pageInfo"]["hasNextPage"]:
             return out
@@ -163,6 +191,44 @@ def render_repos(nodes):
     return "\n".join(lines)
 
 
+def resolved_issues(issues):
+    """Issues closed as completed, each with "fix": the merged PR or commit that closed it, or None."""
+    out = []
+    for i in issues:
+        if i["stateReason"] != "COMPLETED":
+            continue
+        closers = [n.get("closer") for n in i["timelineItems"]["nodes"]]
+        fix = closers[-1] if closers else None
+        if fix and fix["__typename"] == "PullRequest" and not fix["mergedAt"]:
+            fix = None
+        if fix and fix["__typename"] not in ("PullRequest", "Commit"):
+            fix = None
+        out.append({**i, "fix": fix})
+    return out
+
+
+def fix_prs(resolved):
+    """The PRs that resolved issues, shaped like the PRs shipped_in reads."""
+    return [
+        {"repository": i["repository"], "number": i["fix"]["number"], "url": i["fix"]["url"]}
+        for i in resolved
+        if i["fix"] and i["fix"]["__typename"] == "PullRequest"
+    ]
+
+
+def issue_title(title):
+    # Drop template prefixes like "[Bug]: " so the list reads as plain sentences.
+    return re.sub(r"^\s*\[[^\]]{1,20}\]\s*:?\s*", "", title).strip() or title
+
+
+def shipped_mark(shipped, url):
+    if url not in shipped:
+        return ""
+    rel, thanked = shipped[url]
+    tag = md(rel["name"] or rel["tagName"])
+    return f" · 🚀 shipped in [{tag}]({rel['url']})" + (" 🙏" if thanked else "")
+
+
 def shipped_in(merged):
     """PR url -> (release, thanked) for merged PRs a release's notes mention, oldest release first."""
     found = {}
@@ -182,7 +248,7 @@ def shipped_in(merged):
     return found
 
 
-def render_oss(merged, in_review, shipped=None):
+def render_oss(merged, in_review, shipped=None, resolved=(), open_issues=()):
     shipped = shipped or {}
     by_repo = defaultdict(list)
     for p in merged:
@@ -198,7 +264,8 @@ def render_oss(merged, in_review, shipped=None):
             badge("merged PRs", len(merged), "2ea44f"),
             badge("projects", len(repos), "0969da"),
             badge("in 10k+ star repos", big, "8250df"),
-            badge("in review", len(in_review), "bf8700"),
+            *([badge("issues resolved", len(resolved), "1a7f37")] if resolved else []),
+            badge("in review", len(in_review) + len(open_issues), "bf8700"),
         ]),
         "",
         "| Project | Stars | Merged |",
@@ -214,20 +281,33 @@ def render_oss(merged, in_review, shipped=None):
         lines += ["", "<details>", f"<summary><b>{r['nameWithOwner']}</b> · {len(ps)} merged</summary>", ""]
         for p in ps:
             line = f"- [{md(p['title'])}]({p['url']}) · {p['mergedAt'][:10]}"
-            if p["url"] in shipped:
-                rel, thanked = shipped[p["url"]]
-                tag = md(rel["name"] or rel["tagName"])
-                line += f" · 🚀 shipped in [{tag}]({rel['url']})"
-                if thanked:
-                    line += " 🙏"
-            lines.append(line)
+            lines.append(line + shipped_mark(shipped, p["url"]))
         lines += ["", "</details>"]
+
+    if resolved:
+        lines += ["", "**Issues I reported, now resolved**", ""]
+        for i in sorted(resolved, key=lambda i: i["closedAt"], reverse=True):
+            r, fix = i["repository"], i["fix"]
+            line = f"- [{md(issue_title(i['title']))}]({i['url']}) in [{r['nameWithOwner']}]({r['url']})"
+            if fix and fix["__typename"] == "PullRequest":
+                who = (fix["author"] or {}).get("login", "")
+                by = "me" if who.lower() == USER.lower() else f"@{who}" if who else ""
+                line += f" · resolved in [#{fix['number']}]({fix['url']})" + (f" by {by}" if by else "")
+                line += shipped_mark(shipped, fix["url"])
+            elif fix:
+                line += f" · resolved in [{fix['abbreviatedOid']}]({fix['url']})"
+            lines.append(line)
 
     if in_review:
         lines += ["", "**In review now**", ""]
         for p in sorted(in_review, key=lambda p: p["createdAt"], reverse=True):
             r = p["repository"]
             lines.append(f"- [{md(p['title'])}]({p['url']}) in [{r['nameWithOwner']}]({r['url']})")
+    if open_issues:
+        lines += ["", "**Issues I reported, still open**", ""]
+        for i in sorted(open_issues, key=lambda i: i["createdAt"], reverse=True):
+            r = i["repository"]
+            lines.append(f"- [{md(issue_title(i['title']))}]({i['url']}) in [{r['nameWithOwner']}]({r['url']})")
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     lines += ["", f"<sub>Last updated {today}</sub>"]
@@ -246,12 +326,17 @@ def main():
     profile = graphql(PROFILE_QUERY, {"login": USER})["user"]
     merged = external(search(f"is:pr is:merged author:{USER} -user:{USER} sort:updated-desc"))
     in_review = external(search(f"is:pr is:open author:{USER} -user:{USER} sort:created-desc"))
+    resolved = resolved_issues(external(search(
+        f"is:issue is:closed author:{USER} -user:{USER} sort:updated-desc", ISSUE_SEARCH_QUERY)))
+    open_issues = external(search(
+        f"is:issue is:open author:{USER} -user:{USER} sort:created-desc", ISSUE_SEARCH_QUERY))
 
     with open(README, encoding="utf-8") as f:
         text = f.read()
     new = replace_block(text, "ACTIVITY", render_activity(profile["contributionsCollection"]))
     new = replace_block(new, "REPOS", render_repos(profile["repositories"]["nodes"]))
-    new = replace_block(new, "OSS", render_oss(merged, in_review, shipped_in(merged)))
+    shipped = shipped_in(merged + fix_prs(resolved))
+    new = replace_block(new, "OSS", render_oss(merged, in_review, shipped, resolved, open_issues))
 
     # Only the date changed: leave the file alone so there is no daily commit.
     strip = lambda s: re.sub(r"Last updated \d{4}-\d{2}-\d{2}", "", s)
@@ -260,7 +345,7 @@ def main():
         return
     with open(README, "w", encoding="utf-8", newline="\n") as f:
         f.write(new)
-    print(f"updated: {len(merged)} merged, {len(in_review)} in review")
+    print(f"updated: {len(merged)} merged, {len(in_review)} in review, {len(resolved)} issues resolved")
 
 
 if __name__ == "__main__":
