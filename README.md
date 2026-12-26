@@ -5,14 +5,16 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 ### 🚀Latest Open source contributions
 
 <!-- OSS:START -->
-![merged PRs: 16](https://img.shields.io/badge/merged%20PRs-16-2ea44f?style=flat-square) ![projects: 4](https://img.shields.io/badge/projects-4-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![in review: 3](https://img.shields.io/badge/in%20review-3-bf8700?style=flat-square)
+![merged PRs: 20](https://img.shields.io/badge/merged%20PRs-20-2ea44f?style=flat-square) ![projects: 6](https://img.shields.io/badge/projects-6-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![in review: 16](https://img.shields.io/badge/in%20review-16-bf8700?style=flat-square)
 
 | Project | Stars | Merged |
 |---|---:|---:|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 164k | 1 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 164.2k | 1 |
 | [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 61.9k | 3 |
 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | ⭐ 18.3k | 1 |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2.7k | 11 |
+| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | ⭐ 5.4k | 2 |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2.8k | 11 |
+| [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | ⭐ 2.1k | 2 |
 
 <details>
 <summary><b>farion1231/cc-switch</b> · 1 merged</summary>
@@ -38,6 +40,14 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 </details>
 
 <details>
+<summary><b>pierridotite/mobile-agent-testers</b> · 2 merged</summary>
+
+- [setup.ps1: check an API key with Anthropic, as setup.sh does](https://github.com/pierridotite/mobile-agent-testers/pull/169) · 2026-12-25
+- [docs(pt-BR): bring the Portuguese pages up to date with the English ones](https://github.com/pierridotite/mobile-agent-testers/pull/168) · 2026-12-25
+
+</details>
+
+<details>
 <summary><b>erkamyaman/sleepytoken</b> · 11 merged</summary>
 
 - [Read + \[ \] and 1. \[ \] task boxes as ideas (#74)](https://github.com/erkamyaman/sleepytoken/pull/83) · 2026-12-12
@@ -54,19 +64,40 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 </details>
 
+<details>
+<summary><b>msoedov/agentic_security</b> · 2 merged</summary>
+
+- [feat(stenography): add acrostic transform](https://github.com/msoedov/agentic_security/pull/706) · 2026-12-26
+- [refactor: move new_id to agentic_security/ids.py](https://github.com/msoedov/agentic_security/pull/707) · 2026-12-26
+
+</details>
+
 **In review now**
 
+- [tests: skip the du symlink tests where symlinks cannot be created](https://github.com/uutils/coreutils/pull/17937) in [uutils/coreutils](https://github.com/uutils/coreutils)
+- [du: accept unambiguous prefixes in --time-style](https://github.com/uutils/coreutils/pull/17878) in [uutils/coreutils](https://github.com/uutils/coreutils)
+- [fix(config): show the first pick the night will make](https://github.com/erkamyaman/sleepytoken/pull/668) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- [fix(pin): a queue.md that starts with a byte order mark keeps its first pin](https://github.com/erkamyaman/sleepytoken/pull/667) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- [fix(questions): read a QUESTIONS.md that starts with a byte order mark](https://github.com/erkamyaman/sleepytoken/pull/666) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- [test(limits): Claude's weekly reset with a date, and text after the zone (#10)](https://github.com/erkamyaman/sleepytoken/pull/665) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- [test(limits): Codex's usage-limit message as it really prints it (#10)](https://github.com/erkamyaman/sleepytoken/pull/664) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- [fix(pin): --repo with a trailing separator pins the same task once](https://github.com/erkamyaman/sleepytoken/pull/663) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- [fix(i18n): funil e card do negócio em português europeu (#6017)](https://github.com/melgarafael/DeskcommCRM/pull/7152) in [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
+- [fix(i18n): Raio-X de UTMs e cliques em inglês (#7138)](https://github.com/melgarafael/DeskcommCRM/pull/7150) in [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
+- [fix(util): show a path in the home folder with / on Windows too](https://github.com/erkamyaman/sleepytoken/pull/662) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- [test: write config_dir as a multi-line TOML literal, so a temp folder with an apostrophe parses](https://github.com/erkamyaman/sleepytoken/pull/661) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- [fix(sessions): drop a paste whose closing tag has its id](https://github.com/erkamyaman/sleepytoken/pull/660) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
 - [test: run TestDate32WithUserLocation again](https://github.com/ClickHouse/clickhouse-go/pull/2376) in [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go)
 - [reflect: panic in Value.Set when x comes from an unexported field](https://github.com/tinygo-org/tinygo/pull/7334) in [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
 - [PowerShell LS: quote paths with apostrophes in the PowerShell commands](https://github.com/oraios/serena/pull/2356) in [oraios/serena](https://github.com/oraios/serena)
 
-<sub>Last updated 2026-12-25</sub>
+<sub>Last updated 2026-12-26</sub>
 <!-- OSS:END -->
 
 ### 📈 Activity
 
 <!-- ACTIVITY:START -->
-Last 12 months: ![contributions: 153](https://img.shields.io/badge/contributions-153-216e39?style=flat-square) ![commits: 58](https://img.shields.io/badge/commits-58-2ea44f?style=flat-square) ![pull requests: 19](https://img.shields.io/badge/pull%20requests-19-0969da?style=flat-square) ![issues: 2](https://img.shields.io/badge/issues-2-bf8700?style=flat-square) ![private contributions: 63](https://img.shields.io/badge/private%20contributions-63-57606a?style=flat-square)
+Last 12 months: ![contributions: 181](https://img.shields.io/badge/contributions-181-216e39?style=flat-square) ![commits: 62](https://img.shields.io/badge/commits-62-2ea44f?style=flat-square) ![pull requests: 36](https://img.shields.io/badge/pull%20requests-36-0969da?style=flat-square) ![reviews: 1](https://img.shields.io/badge/reviews-1-8250df?style=flat-square) ![issues: 3](https://img.shields.io/badge/issues-3-bf8700?style=flat-square) ![private contributions: 64](https://img.shields.io/badge/private%20contributions-64-57606a?style=flat-square)
 <!-- ACTIVITY:END -->
 
 ### 🧩 Some small/mid side projects
