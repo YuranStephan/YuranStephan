@@ -5,7 +5,7 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 ### 🚀Latest Open source contributions
 
 <!-- OSS:START -->
-![merged PRs: 20](https://img.shields.io/badge/merged%20PRs-20-2ea44f?style=flat-square) ![projects: 6](https://img.shields.io/badge/projects-6-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![in review: 16](https://img.shields.io/badge/in%20review-16-bf8700?style=flat-square)
+![merged PRs: 20](https://img.shields.io/badge/merged%20PRs-20-2ea44f?style=flat-square) ![projects: 6](https://img.shields.io/badge/projects-6-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![issues resolved: 2](https://img.shields.io/badge/issues%20resolved-2-1a7f37?style=flat-square) ![in review: 17](https://img.shields.io/badge/in%20review-17-bf8700?style=flat-square)
 
 | Project | Stars | Merged |
 |---|---:|---:|
@@ -72,6 +72,11 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 </details>
 
+**Issues I reported, now resolved**
+
+- [Grep can't find the bundled rg when the venv isn't activated](https://github.com/agentscope-ai/agentscope/issues/4741) in [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · resolved in [#4742](https://github.com/agentscope-ai/agentscope/pull/4742) by @lorenzozanee
+- [Would you take an optional local page for status, ideas and the morning report?](https://github.com/erkamyaman/sleepytoken/issues/93) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) · resolved in [#624](https://github.com/erkamyaman/sleepytoken/pull/624) by @athrvd77
+
 **In review now**
 
 - [tests: skip the du symlink tests where symlinks cannot be created](https://github.com/uutils/coreutils/pull/17937) in [uutils/coreutils](https://github.com/uutils/coreutils)
@@ -91,13 +96,17 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 - [reflect: panic in Value.Set when x comes from an unexported field](https://github.com/tinygo-org/tinygo/pull/7334) in [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
 - [PowerShell LS: quote paths with apostrophes in the PowerShell commands](https://github.com/oraios/serena/pull/2356) in [oraios/serena](https://github.com/oraios/serena)
 
+**Issues I reported, still open**
+
+- [tests: symlink tests fail on Windows without Developer Mode (os error 1314)](https://github.com/uutils/coreutils/issues/17936) in [uutils/coreutils](https://github.com/uutils/coreutils)
+
 <sub>Last updated 2026-12-26</sub>
 <!-- OSS:END -->
 
 ### 📈 Activity
 
 <!-- ACTIVITY:START -->
-Last 12 months: ![contributions: 181](https://img.shields.io/badge/contributions-181-216e39?style=flat-square) ![commits: 62](https://img.shields.io/badge/commits-62-2ea44f?style=flat-square) ![pull requests: 36](https://img.shields.io/badge/pull%20requests-36-0969da?style=flat-square) ![reviews: 1](https://img.shields.io/badge/reviews-1-8250df?style=flat-square) ![issues: 3](https://img.shields.io/badge/issues-3-bf8700?style=flat-square) ![private contributions: 64](https://img.shields.io/badge/private%20contributions-64-57606a?style=flat-square)
+Last 12 months: ![contributions: 182](https://img.shields.io/badge/contributions-182-216e39?style=flat-square) ![commits: 63](https://img.shields.io/badge/commits-63-2ea44f?style=flat-square) ![pull requests: 36](https://img.shields.io/badge/pull%20requests-36-0969da?style=flat-square) ![reviews: 1](https://img.shields.io/badge/reviews-1-8250df?style=flat-square) ![issues: 3](https://img.shields.io/badge/issues-3-bf8700?style=flat-square) ![private contributions: 64](https://img.shields.io/badge/private%20contributions-64-57606a?style=flat-square)
 <!-- ACTIVITY:END -->
 
 ### 🧩 Some small/mid side projects
