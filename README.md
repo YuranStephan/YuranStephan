@@ -5,15 +5,15 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 ### 🚀Latest Open source contributions
 
 <!-- OSS:START -->
-![merged PRs: 29](https://img.shields.io/badge/merged%20PRs-29-2ea44f?style=flat-square) ![projects: 6](https://img.shields.io/badge/projects-6-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![issues resolved: 2](https://img.shields.io/badge/issues%20resolved-2-1a7f37?style=flat-square) ![in review: 16](https://img.shields.io/badge/in%20review-16-bf8700?style=flat-square)
+![merged PRs: 35](https://img.shields.io/badge/merged%20PRs-35-2ea44f?style=flat-square) ![projects: 6](https://img.shields.io/badge/projects-6-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![issues resolved: 2](https://img.shields.io/badge/issues%20resolved-2-1a7f37?style=flat-square) ![in review: 10](https://img.shields.io/badge/in%20review-10-bf8700?style=flat-square)
 
 | Project | Stars | Merged |
 |---|---:|---:|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 164.4k | 1 |
-| [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 61.9k | 3 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 164.7k | 1 |
+| [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 62k | 3 |
 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | ⭐ 18.3k | 1 |
-| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | ⭐ 5.5k | 2 |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2.8k | 20 |
+| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | ⭐ 5.6k | 2 |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2.9k | 26 |
 | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | ⭐ 2.1k | 2 |
 
 <details>
@@ -48,8 +48,14 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 </details>
 
 <details>
-<summary><b>erkamyaman/sleepytoken</b> · 20 merged</summary>
+<summary><b>erkamyaman/sleepytoken</b> · 26 merged</summary>
 
+- [fix(report): quote Windows paths in the fix commands for PowerShell and cmd](https://github.com/erkamyaman/sleepytoken/pull/677) · 2026-12-27
+- [test(usage): read /usage as Claude Code 2.1 prints it](https://github.com/erkamyaman/sleepytoken/pull/672) · 2026-12-27
+- [fix(util): read ~\\ as the home folder on Windows](https://github.com/erkamyaman/sleepytoken/pull/675) · 2026-12-27
+- [fix(post): say how to install gh on Windows and Linux too](https://github.com/erkamyaman/sleepytoken/pull/676) · 2026-12-27
+- [fix(agents): aider leaves the repository's .gitignore alone](https://github.com/erkamyaman/sleepytoken/pull/671) · 2026-12-27
+- [fix(sources): read a bold idea label without its asterisks](https://github.com/erkamyaman/sleepytoken/pull/674) · 2026-12-27
 - [fix(config): show the first pick the night will make](https://github.com/erkamyaman/sleepytoken/pull/668) · 2026-12-26
 - [fix(sessions): drop a paste whose closing tag has its id](https://github.com/erkamyaman/sleepytoken/pull/660) · 2026-12-26
 - [test(limits): Codex's usage-limit message as it really prints it (#10)](https://github.com/erkamyaman/sleepytoken/pull/664) · 2026-12-26
@@ -88,12 +94,6 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 **In review now**
 
-- [fix(report): quote Windows paths in the fix commands for PowerShell and cmd](https://github.com/erkamyaman/sleepytoken/pull/677) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
-- [fix(post): say how to install gh on Windows and Linux too](https://github.com/erkamyaman/sleepytoken/pull/676) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
-- [fix(util): read ~\\ as the home folder on Windows](https://github.com/erkamyaman/sleepytoken/pull/675) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
-- [fix(sources): read a bold idea label without its asterisks](https://github.com/erkamyaman/sleepytoken/pull/674) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
-- [test(usage): read /usage as Claude Code 2.1 prints it](https://github.com/erkamyaman/sleepytoken/pull/672) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
-- [fix(agents): aider leaves the repository's .gitignore alone](https://github.com/erkamyaman/sleepytoken/pull/671) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
 - [tests: skip the du symlink tests where symlinks cannot be created](https://github.com/uutils/coreutils/pull/17937) in [uutils/coreutils](https://github.com/uutils/coreutils)
 - [du: accept unambiguous prefixes in --time-style](https://github.com/uutils/coreutils/pull/17878) in [uutils/coreutils](https://github.com/uutils/coreutils)
 - [fix(i18n): funil e card do negócio em português europeu (#6017)](https://github.com/melgarafael/DeskcommCRM/pull/7152) in [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
@@ -108,13 +108,13 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 - [aider with no model or key opens a browser and waits 5 minutes on every run](https://github.com/erkamyaman/sleepytoken/issues/673) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
 - [tests: symlink tests fail on Windows without Developer Mode (os error 1314)](https://github.com/uutils/coreutils/issues/17936) in [uutils/coreutils](https://github.com/uutils/coreutils)
 
-<sub>Last updated 2026-12-27</sub>
+<sub>Last updated 2026-12-28</sub>
 <!-- OSS:END -->
 
 ### 📈 Activity
 
 <!-- ACTIVITY:START -->
-Last 12 months: ![contributions: 228](https://img.shields.io/badge/contributions-228-216e39?style=flat-square) ![commits: 77](https://img.shields.io/badge/commits-77-2ea44f?style=flat-square) ![pull requests: 43](https://img.shields.io/badge/pull%20requests-43-0969da?style=flat-square) ![reviews: 1](https://img.shields.io/badge/reviews-1-8250df?style=flat-square) ![issues: 5](https://img.shields.io/badge/issues-5-bf8700?style=flat-square) ![private contributions: 87](https://img.shields.io/badge/private%20contributions-87-57606a?style=flat-square)
+Last 12 months: ![contributions: 237](https://img.shields.io/badge/contributions-237-216e39?style=flat-square) ![commits: 86](https://img.shields.io/badge/commits-86-2ea44f?style=flat-square) ![pull requests: 43](https://img.shields.io/badge/pull%20requests-43-0969da?style=flat-square) ![reviews: 1](https://img.shields.io/badge/reviews-1-8250df?style=flat-square) ![issues: 5](https://img.shields.io/badge/issues-5-bf8700?style=flat-square) ![private contributions: 87](https://img.shields.io/badge/private%20contributions-87-57606a?style=flat-square)
 <!-- ACTIVITY:END -->
 
 ### 🧩 Some small/mid side projects
