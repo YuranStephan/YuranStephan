@@ -5,14 +5,15 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 ### 🚀Latest Open source contributions
 
 <!-- OSS:START -->
-![merged PRs: 35](https://img.shields.io/badge/merged%20PRs-35-2ea44f?style=flat-square) ![projects: 6](https://img.shields.io/badge/projects-6-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![issues resolved: 2](https://img.shields.io/badge/issues%20resolved-2-1a7f37?style=flat-square) ![in review: 10](https://img.shields.io/badge/in%20review-10-bf8700?style=flat-square)
+![merged PRs: 37](https://img.shields.io/badge/merged%20PRs-37-2ea44f?style=flat-square) ![projects: 7](https://img.shields.io/badge/projects-7-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![issues resolved: 2](https://img.shields.io/badge/issues%20resolved-2-1a7f37?style=flat-square) ![in review: 8](https://img.shields.io/badge/in%20review-8-bf8700?style=flat-square)
 
 | Project | Stars | Merged |
 |---|---:|---:|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 164.7k | 1 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 165k | 1 |
 | [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 62k | 3 |
 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | ⭐ 18.3k | 1 |
-| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | ⭐ 5.6k | 2 |
+| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | ⭐ 5.9k | 2 |
+| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | ⭐ 5.8k | 2 |
 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2.9k | 26 |
 | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | ⭐ 2.1k | 2 |
 
@@ -36,6 +37,14 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 <summary><b>tinygo-org/tinygo</b> · 1 merged</summary>
 
 - [reflect: make the result of Slice and Slice3 non-addressable](https://github.com/tinygo-org/tinygo/pull/7333) · 2026-12-20
+
+</details>
+
+<details>
+<summary><b>melgarafael/DeskcommCRM</b> · 2 merged</summary>
+
+- [fix(i18n): Raio-X de UTMs e cliques em inglês (#7138)](https://github.com/melgarafael/DeskcommCRM/pull/7150) · 2026-12-29 · 🚀 shipped in [v1.179.0](https://github.com/melgarafael/DeskcommCRM/releases/tag/v1.179.0) 🙏
+- [fix(i18n): funil e card do negócio em português europeu (#6017)](https://github.com/melgarafael/DeskcommCRM/pull/7152) · 2026-12-28 · 🚀 shipped in [v1.179.0](https://github.com/melgarafael/DeskcommCRM/releases/tag/v1.179.0) 🙏
 
 </details>
 
@@ -96,8 +105,6 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 - [tests: skip the du symlink tests where symlinks cannot be created](https://github.com/uutils/coreutils/pull/17937) in [uutils/coreutils](https://github.com/uutils/coreutils)
 - [du: accept unambiguous prefixes in --time-style](https://github.com/uutils/coreutils/pull/17878) in [uutils/coreutils](https://github.com/uutils/coreutils)
-- [fix(i18n): funil e card do negócio em português europeu (#6017)](https://github.com/melgarafael/DeskcommCRM/pull/7152) in [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
-- [fix(i18n): Raio-X de UTMs e cliques em inglês (#7138)](https://github.com/melgarafael/DeskcommCRM/pull/7150) in [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)
 - [test: run TestDate32WithUserLocation again](https://github.com/ClickHouse/clickhouse-go/pull/2376) in [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go)
 - [reflect: panic in Value.Set when x comes from an unexported field](https://github.com/tinygo-org/tinygo/pull/7334) in [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
 - [PowerShell LS: quote paths with apostrophes in the PowerShell commands](https://github.com/oraios/serena/pull/2356) in [oraios/serena](https://github.com/oraios/serena)
@@ -108,13 +115,13 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 - [aider with no model or key opens a browser and waits 5 minutes on every run](https://github.com/erkamyaman/sleepytoken/issues/673) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
 - [tests: symlink tests fail on Windows without Developer Mode (os error 1314)](https://github.com/uutils/coreutils/issues/17936) in [uutils/coreutils](https://github.com/uutils/coreutils)
 
-<sub>Last updated 2026-12-28</sub>
+<sub>Last updated 2026-12-29</sub>
 <!-- OSS:END -->
 
 ### 📈 Activity
 
 <!-- ACTIVITY:START -->
-Last 12 months: ![contributions: 237](https://img.shields.io/badge/contributions-237-216e39?style=flat-square) ![commits: 86](https://img.shields.io/badge/commits-86-2ea44f?style=flat-square) ![pull requests: 43](https://img.shields.io/badge/pull%20requests-43-0969da?style=flat-square) ![reviews: 1](https://img.shields.io/badge/reviews-1-8250df?style=flat-square) ![issues: 5](https://img.shields.io/badge/issues-5-bf8700?style=flat-square) ![private contributions: 87](https://img.shields.io/badge/private%20contributions-87-57606a?style=flat-square)
+Last 12 months: ![contributions: 240](https://img.shields.io/badge/contributions-240-216e39?style=flat-square) ![commits: 89](https://img.shields.io/badge/commits-89-2ea44f?style=flat-square) ![pull requests: 43](https://img.shields.io/badge/pull%20requests-43-0969da?style=flat-square) ![reviews: 1](https://img.shields.io/badge/reviews-1-8250df?style=flat-square) ![issues: 5](https://img.shields.io/badge/issues-5-bf8700?style=flat-square) ![private contributions: 87](https://img.shields.io/badge/private%20contributions-87-57606a?style=flat-square)
 <!-- ACTIVITY:END -->
 
 ### 🧩 Some small/mid side projects
