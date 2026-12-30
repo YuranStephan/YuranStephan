@@ -5,16 +5,16 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 ### 🚀Latest Open source contributions
 
 <!-- OSS:START -->
-![merged PRs: 37](https://img.shields.io/badge/merged%20PRs-37-2ea44f?style=flat-square) ![projects: 7](https://img.shields.io/badge/projects-7-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![issues resolved: 2](https://img.shields.io/badge/issues%20resolved-2-1a7f37?style=flat-square) ![in review: 8](https://img.shields.io/badge/in%20review-8-bf8700?style=flat-square)
+![merged PRs: 37](https://img.shields.io/badge/merged%20PRs-37-2ea44f?style=flat-square) ![projects: 7](https://img.shields.io/badge/projects-7-0969da?style=flat-square) ![in 10k+ star repos: 5](https://img.shields.io/badge/in%2010k%2B%20star%20repos-5-8250df?style=flat-square) ![issues resolved: 4](https://img.shields.io/badge/issues%20resolved-4-1a7f37?style=flat-square) ![in review: 6](https://img.shields.io/badge/in%20review-6-bf8700?style=flat-square)
 
 | Project | Stars | Merged |
 |---|---:|---:|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 165k | 1 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 165.2k | 1 |
 | [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 62k | 3 |
 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | ⭐ 18.3k | 1 |
+| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | ⭐ 5.9k | 2 |
 | [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | ⭐ 5.9k | 2 |
-| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | ⭐ 5.8k | 2 |
-| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 2.9k | 26 |
+| [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | ⭐ 3k | 26 |
 | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | ⭐ 2.1k | 2 |
 
 <details>
@@ -41,18 +41,18 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 </details>
 
 <details>
-<summary><b>melgarafael/DeskcommCRM</b> · 2 merged</summary>
-
-- [fix(i18n): Raio-X de UTMs e cliques em inglês (#7138)](https://github.com/melgarafael/DeskcommCRM/pull/7150) · 2026-12-29 · 🚀 shipped in [v1.179.0](https://github.com/melgarafael/DeskcommCRM/releases/tag/v1.179.0) 🙏
-- [fix(i18n): funil e card do negócio em português europeu (#6017)](https://github.com/melgarafael/DeskcommCRM/pull/7152) · 2026-12-28 · 🚀 shipped in [v1.179.0](https://github.com/melgarafael/DeskcommCRM/releases/tag/v1.179.0) 🙏
-
-</details>
-
-<details>
 <summary><b>pierridotite/mobile-agent-testers</b> · 2 merged</summary>
 
 - [setup.ps1: check an API key with Anthropic, as setup.sh does](https://github.com/pierridotite/mobile-agent-testers/pull/169) · 2026-12-25
 - [docs(pt-BR): bring the Portuguese pages up to date with the English ones](https://github.com/pierridotite/mobile-agent-testers/pull/168) · 2026-12-25
+
+</details>
+
+<details>
+<summary><b>melgarafael/DeskcommCRM</b> · 2 merged</summary>
+
+- [fix(i18n): Raio-X de UTMs e cliques em inglês (#7138)](https://github.com/melgarafael/DeskcommCRM/pull/7150) · 2026-12-29 · 🚀 shipped in [v1.179.0](https://github.com/melgarafael/DeskcommCRM/releases/tag/v1.179.0) 🙏
+- [fix(i18n): funil e card do negócio em português europeu (#6017)](https://github.com/melgarafael/DeskcommCRM/pull/7152) · 2026-12-28 · 🚀 shipped in [v1.179.0](https://github.com/melgarafael/DeskcommCRM/releases/tag/v1.179.0) 🙏
 
 </details>
 
@@ -98,6 +98,8 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 **Issues I reported, now resolved**
 
+- [A short network outage retires every agent and gives up its task for the rest of the night](https://github.com/erkamyaman/sleepytoken/issues/678) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+- [aider with no model or key opens a browser and waits 5 minutes on every run](https://github.com/erkamyaman/sleepytoken/issues/673) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
 - [Grep can't find the bundled rg when the venv isn't activated](https://github.com/agentscope-ai/agentscope/issues/4741) in [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) · resolved in [#4742](https://github.com/agentscope-ai/agentscope/pull/4742) by @lorenzozanee
 - [Would you take an optional local page for status, ideas and the morning report?](https://github.com/erkamyaman/sleepytoken/issues/93) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) · resolved in [#624](https://github.com/erkamyaman/sleepytoken/pull/624) by @athrvd77
 
@@ -111,11 +113,9 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 **Issues I reported, still open**
 
-- [A short network outage retires every agent and gives up its task for the rest of the night](https://github.com/erkamyaman/sleepytoken/issues/678) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
-- [aider with no model or key opens a browser and waits 5 minutes on every run](https://github.com/erkamyaman/sleepytoken/issues/673) in [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
 - [tests: symlink tests fail on Windows without Developer Mode (os error 1314)](https://github.com/uutils/coreutils/issues/17936) in [uutils/coreutils](https://github.com/uutils/coreutils)
 
-<sub>Last updated 2026-12-29</sub>
+<sub>Last updated 2026-12-30</sub>
 <!-- OSS:END -->
 
 ### 📈 Activity
