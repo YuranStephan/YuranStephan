@@ -9,8 +9,8 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 | Project | Stars | Merged |
 |---|---:|---:|
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 165.5k | 1 |
-| [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 62k | 3 |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 165.7k | 1 |
+| [sharkdp/bat](https://github.com/sharkdp/bat) | ⭐ 62.1k | 3 |
 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | ⭐ 18.3k | 1 |
 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | ⭐ 6k | 2 |
 | [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | ⭐ 5.9k | 2 |
@@ -115,7 +115,7 @@ Computer Engineer from Mozambique 🇲🇿 working directly with Big Data, Artif
 
 - [tests: symlink tests fail on Windows without Developer Mode (os error 1314)](https://github.com/uutils/coreutils/issues/17936) in [uutils/coreutils](https://github.com/uutils/coreutils)
 
-<sub>Last updated 2026-12-31</sub>
+<sub>Last updated 2027-01-01</sub>
 <!-- OSS:END -->
 
 ### 📈 Activity
